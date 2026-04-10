@@ -1,0 +1,267 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.4;
+  filter: contrast(1.2) brightness(0.7);
+
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+}
+
+.logo {
+  width: 220px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: white;
+  color: black;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.subtitulo {
+  color: #fff;
+  margin: 15px 0 25px;
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.grid-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.produto {
+  width: 250px;
+}
+
+.produto img {
+  width: 100%;
+}
+
+.produtos {
+  padding: 100px 10%;
+  background: #000;
+}
+
+.titulo-produtos {
+  font-size: 30px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+button {
+  margin-top: 10px;
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+  color: black;
+  transform: scale(1.1);
+}
+
+.titulo {
+  font-size: 70px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.subtitulo {
+  font-size: 22px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.produto h3 {
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.produto p {
+  font-weight: 300;
+}
+
+.titulo-produtos {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.instagram {
+  background: #111;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.instagram h2 {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.instagram p {
+  color: #aaa;
+  margin: 10px 0 20px;
+}
+
+.btn-instagram {
+  display: inline-block;
+  padding: 12px 25px;
+  border: 1px solid white;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-instagram:hover {
+  background: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+.sobre {
+  padding: 100px 10%;
+  display: flex;
+  justify-content: center;
+  background: #000;
+}
+
+.sobre-box {
+  max-width: 700px;
+  background: #111;
+  padding: 40px;
+  border-radius: 10px;
+
+  /* efeito relevo */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+  text-align: center;
+}
+
+.sobre-box h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.sobre-box p {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+.footer {
+  background: #000;
+  padding: 80px 10%;
+  border-top: 1px solid #111;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-col {
+  max-width: 300px;
+}
+
+.footer-col h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.footer-col p,
+.footer-col li {
+  color: #aaa;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li:hover {
+  color: white;
+  cursor: pointer;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  width: 35px;
+  height: 35px;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: white;
+  color: black;
+}
+
+.whatsapp {
+  display: inline-block;
+  margin: 15px 0;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid white;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: white;
+  color: black;
+}
